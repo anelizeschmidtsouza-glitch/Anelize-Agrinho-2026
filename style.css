@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(#dfffdc,#f8fff8);
+    text-align:center;
+    color:#333;
+}
+
+header{
+    background:#ff69b4;
+    color:white;
+    padding:30px;
+}
+
+.conteudo{
+    max-width:900px;
+    margin:30px auto;
+    padding:20px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+h2{
+    margin:20px 0;
+    color:#2e7d32;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    margin:10px 0;
+}
+
+.jogo{
+    margin:30px auto;
+    max-width:600px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+#flor{
+    font-size:100px;
+    margin:20px;
+    transition:0.3s;
+}
+
+.status{
+    margin:20px;
+    font-size:20px;
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    background:#4caf50;
+    color:white;
+}
+
+button:hover{
+    background:#388e3c;
+}
+
+#mensagem{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+}

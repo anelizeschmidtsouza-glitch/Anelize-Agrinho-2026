@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Saudáveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌸 Flores Saudáveis 🌸</h1>
+    <p>Aprenda a plantar, cuidar e jogar!</p>
+</header>
+
+<section class="conteudo">
+    <h2>🌱 Como Plantar Flores</h2>
+
+    <p>
+        Escolha uma terra fértil e um local que receba luz solar.
+        Faça um pequeno buraco, coloque a semente ou muda,
+        cubra com terra e regue com cuidado.
+    </p>
+
+    <h2>💧 Como Cuidar das Flores</h2>
+
+    <ul>
+        <li>Regue regularmente sem encharcar.</li>
+        <li>Deixe a planta receber luz solar.</li>
+        <li>Use adubo periodicamente.</li>
+        <li>Retire folhas secas.</li>
+        <li>Proteja contra pragas.</li>
+    </ul>
+
+    <h2>🌷 Como Evitar que Fiquem Feias</h2>
+
+    <p>
+        O excesso de água pode apodrecer as raízes.
+        Pouca luz enfraquece a planta.
+        A falta de nutrientes deixa as flores sem brilho.
+        O segredo é equilíbrio.
+    </p>
+</section>
+
+<section class="jogo">
+    <h2>🎮 Jogo: Cuide da Flor</h2>
+
+    <div id="flor">🌱</div>
+
+    <div class="status">
+        <p>💧 Água: <span id="agua">50</span>%</p>
+        <p>☀️ Sol: <span id="sol">50</span>%</p>
+        <p>🌿 Nutrientes: <span id="nutrientes">50</span>%</p>
+    </div>
+
+    <div class="botoes">
+        <button onclick="regar()">Regar</button>
+        <button onclick="darSol()">Dar Sol</button>
+        <button onclick="adubar()">Adubar</button>
+    </div>
+
+    <p id="mensagem"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
